@@ -3,46 +3,46 @@
 Добро пожаловать в внутреннюю вики GrowerHub. Здесь собраны знания о железе на ESP32, сервере FastAPI, MQTT-протоколе и пользовательском опыте системы умного полива.
 
 ## 🧩 Архитектура и инфраструктура
-- [Обзор системы](architecture-overview.md)
-- [Компоненты](architecture-components.md)
-- [Схемы взаимодействия](architecture-diagrams.md)
-- [Деплой и обновления](architecture-deploy.md)
-- [Мониторинг и логирование](architecture-monitoring.md)
+- [Обзор системы](architecture-overview)
+- [Компоненты](architecture-components)
+- [Схемы взаимодействия](architecture-diagrams)
+- [Деплой и обновления](architecture-deploy)
+- [Мониторинг и логирование](architecture-monitoring)
 
 ## ⚙️ Разработка и код
-- [Сервер (FastAPI)](dev-server.md)
-- [Прошивка ESP32](dev-firmware.md)
-- [MQTT и протоколы обмена](dev-mqtt.md)
-- [Тестирование](dev-testing.md)
-- [Стиль кода](dev-code-style.md)
+- [Сервер (FastAPI)](dev-server)
+- [Прошивка ESP32](dev-firmware)
+- [MQTT и протоколы обмена](dev-mqtt)
+- [Тестирование](dev-testing)
+- [Стиль кода](dev-code-style)
 
 ## 🌿 Продукт и UX
-- [Устройство](product-device.md)
-- [Веб-интерфейс](product-web-ui.md)
-- [Сценарий пользователя](product-userflow.md)
-- [Инструкции для пользователя](product-instructions.md)
+- [Устройство](product-device)
+- [Веб-интерфейс](product-web-ui)
+- [Сценарий пользователя](product-userflow)
+- [Инструкции для пользователя](product-instructions)
 
 ## 💼 Маркетинг и бизнес
-- [Рынок и гипотезы](business-research.md)
-- [Ценообразование](business-pricing.md)
-- [Позиционирование](business-positioning.md)
+- [Рынок и гипотезы](business-research)
+- [Ценообразование](business-pricing)
+- [Позиционирование](business-positioning)
 
 ## 🧠 Исследования и аналитика
-- [Журнал экспериментов](research-experiments.md)
-- [Анализ данных](research-data-analysis.md)
+- [Журнал экспериментов](research-experiments)
+- [Анализ данных](research-data-analysis)
 
 ## 🧰 Администрирование
-- [Инфраструктура и Ansible](admin-ansible.md)
-- [Сервер и безопасность](admin-server.md)
+- [Инфраструктура и Ansible](admin-ansible)
+- [Сервер и безопасность](admin-server)
 
 ## 🗂️ Организация проекта
-- [Roadmap](project-roadmap.md)
-- [CHANGELOG](project-changelog.md)
+- [Roadmap](project-roadmap)
+- [CHANGELOG](project-changelog)
 
 ## С чего начать
-1. Прочитайте [Архитектура → Обзор](architecture-overview.md), чтобы понять общую схему.
-2. Загляните в [Backend / FastAPI](dev-server.md) и [Прошивка ESP32](dev-firmware.md) для деталей реализации.
-3. Повторите ручной сценарий из [Веб-интерфейса](product-web-ui.md), чтобы увидеть систему в действии.
-4. Настройте локальную среду с помощью инструкций из [Тестирования](dev-testing.md).
-5. Согласуйте планы развития через [Дорожную карту](project-roadmap.md), когда контент будет добавлен.
+1. Прочитайте [Архитектура → Обзор](architecture-overview), чтобы понять общую схему.
+2. Загляните в [Backend / FastAPI](dev-server) и [Прошивка ESP32](dev-firmware) для деталей реализации.
+3. Повторите ручной сценарий из [Веб-интерфейса](product-web-ui), чтобы увидеть систему в действии.
+4. Настройте локальную среду с помощью инструкций из [Тестирования](dev-testing).
+5. Согласуйте планы развития через [Дорожную карту](project-roadmap), когда контент будет добавлен.
 
