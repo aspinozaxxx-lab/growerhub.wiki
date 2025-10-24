@@ -1,42 +1,43 @@
-# GrowerHub Wiki
+﻿# GrowerHub Wiki
 
-Добро пожаловать в внутреннюю вики GrowerHub. Здесь собраны знания о железе на ESP32, сервере FastAPI, MQTT-протоколе и пользовательском опыте системы умного полива.
+Р”РѕР±СЂРѕ РїРѕР¶Р°Р»РѕРІР°С‚СЊ РІ РІРЅСѓС‚СЂРµРЅРЅСЋСЋ РІРёРєРё GrowerHub. Р—РґРµСЃСЊ СЃРѕР±СЂР°РЅС‹ Р·РЅР°РЅРёСЏ Рѕ Р¶РµР»РµР·Рµ РЅР° ESP32, СЃРµСЂРІРµСЂРµ FastAPI, MQTT-РїСЂРѕС‚РѕРєРѕР»Рµ Рё РїРѕР»СЊР·РѕРІР°С‚РµР»СЊСЃРєРѕРј РѕРїС‹С‚Рµ СЃРёСЃС‚РµРјС‹ СѓРјРЅРѕРіРѕ РїРѕР»РёРІР°.
 
-## Содержание
-- **Архитектура**
-  - [Обзор](architecture/overview.md)
-  - [Компоненты](architecture/components.md)
-  - [Диаграммы](architecture/diagrams.md)
-  - [Деплой](architecture/deploy.md)
-  - [Мониторинг](architecture/monitoring.md)
-- **Разработка**
-  - [Backend / FastAPI](dev/server.md)
-  - [Прошивка ESP32](dev/firmware.md)
-  - [MQTT и протокол](dev/mqtt.md)
-  - [Тестирование](dev/testing.md)
-  - [Code Style](dev/code-style.md)
-- **Продукт**
-  - [Устройство](product/device.md)
-  - [Веб-интерфейс](product/web-ui.md)
-  - [Пользовательский путь](product/userflow.md)
-  - [Инструкции](product/instructions.md)
-- **Бизнес**
-  - [Исследования](business/research.md)
-  - [Ценообразование](business/pricing.md)
-  - [Позиционирование](business/positioning.md)
+## РЎРѕРґРµСЂР¶Р°РЅРёРµ
+- **РђСЂС…РёС‚РµРєС‚СѓСЂР°**
+  - [РћР±Р·РѕСЂ](architecture-overview.md)
+  - [РљРѕРјРїРѕРЅРµРЅС‚С‹](architecture-components.md)
+  - [Р”РёР°РіСЂР°РјРјС‹](architecture-diagrams.md)
+  - [Р”РµРїР»РѕР№](architecture-deploy.md)
+  - [РњРѕРЅРёС‚РѕСЂРёРЅРі](architecture-monitoring.md)
+- **Р Р°Р·СЂР°Р±РѕС‚РєР°**
+  - [Backend / FastAPI](dev-server.md)
+  - [РџСЂРѕС€РёРІРєР° ESP32](dev-firmware.md)
+  - [MQTT Рё РїСЂРѕС‚РѕРєРѕР»](dev-mqtt.md)
+  - [РўРµСЃС‚РёСЂРѕРІР°РЅРёРµ](dev-testing.md)
+  - [Code Style](dev-code-style.md)
+- **РџСЂРѕРґСѓРєС‚**
+  - [РЈСЃС‚СЂРѕР№СЃС‚РІРѕ](product-device.md)
+  - [Р’РµР±-РёРЅС‚РµСЂС„РµР№СЃ](product-web-ui.md)
+  - [РџРѕР»СЊР·РѕРІР°С‚РµР»СЊСЃРєРёР№ РїСѓС‚СЊ](product-userflow.md)
+  - [РРЅСЃС‚СЂСѓРєС†РёРё](product-instructions.md)
+- **Р‘РёР·РЅРµСЃ**
+  - [РСЃСЃР»РµРґРѕРІР°РЅРёСЏ](business-research.md)
+  - [Р¦РµРЅРѕРѕР±СЂР°Р·РѕРІР°РЅРёРµ](business-pricing.md)
+  - [РџРѕР·РёС†РёРѕРЅРёСЂРѕРІР°РЅРёРµ](business-positioning.md)
 - **Research**
-  - [Эксперименты](research/experiments.md)
-  - [Аналитика данных](research/data-analysis.md)
-- **Администрирование**
-  - [Ansible](admin/ansible.md)
-  - [Сервер](admin/server.md)
-- **Проект**
-  - [Дорожная карта](project/roadmap.md)
-  - [Changelog](project/changelog.md)
+  - [Р­РєСЃРїРµСЂРёРјРµРЅС‚С‹](research-experiments.md)
+  - [РђРЅР°Р»РёС‚РёРєР° РґР°РЅРЅС‹С…](research-data-analysis.md)
+- **РђРґРјРёРЅРёСЃС‚СЂРёСЂРѕРІР°РЅРёРµ**
+  - [Ansible](admin-ansible.md)
+  - [РЎРµСЂРІРµСЂ](admin-server.md)
+- **РџСЂРѕРµРєС‚**
+  - [Р”РѕСЂРѕР¶РЅР°СЏ РєР°СЂС‚Р°](project-roadmap.md)
+  - [Changelog](project-changelog.md)
 
-## С чего начать
-1. Прочитайте [Архитектура → Обзор](architecture/overview.md), чтобы понять общую схему.
-2. Загляните в [Backend / FastAPI](dev/server.md) и [Прошивка ESP32](dev/firmware.md) для деталей реализации.
-3. Повторите ручной сценарий из [Веб-интерфейса](product/web-ui.md), чтобы увидеть систему в действии.
-4. Настройте локальную среду с помощью инструкций из [Тестирования](dev/testing.md).
-5. Согласуйте планы развития через [Дорожную карту](project/roadmap.md), когда контент будет добавлен.
+## РЎ С‡РµРіРѕ РЅР°С‡Р°С‚СЊ
+1. РџСЂРѕС‡РёС‚Р°Р№С‚Рµ [РђСЂС…РёС‚РµРєС‚СѓСЂР° в†’ РћР±Р·РѕСЂ](architecture-overview.md), С‡С‚РѕР±С‹ РїРѕРЅСЏС‚СЊ РѕР±С‰СѓСЋ СЃС…РµРјСѓ.
+2. Р—Р°РіР»СЏРЅРёС‚Рµ РІ [Backend / FastAPI](dev-server.md) Рё [РџСЂРѕС€РёРІРєР° ESP32](dev-firmware.md) РґР»СЏ РґРµС‚Р°Р»РµР№ СЂРµР°Р»РёР·Р°С†РёРё.
+3. РџРѕРІС‚РѕСЂРёС‚Рµ СЂСѓС‡РЅРѕР№ СЃС†РµРЅР°СЂРёР№ РёР· [Р’РµР±-РёРЅС‚РµСЂС„РµР№СЃР°](product-web-ui.md), С‡С‚РѕР±С‹ СѓРІРёРґРµС‚СЊ СЃРёСЃС‚РµРјСѓ РІ РґРµР№СЃС‚РІРёРё.
+4. РќР°СЃС‚СЂРѕР№С‚Рµ Р»РѕРєР°Р»СЊРЅСѓСЋ СЃСЂРµРґСѓ СЃ РїРѕРјРѕС‰СЊСЋ РёРЅСЃС‚СЂСѓРєС†РёР№ РёР· [РўРµСЃС‚РёСЂРѕРІР°РЅРёСЏ](dev-testing.md).
+5. РЎРѕРіР»Р°СЃСѓР№С‚Рµ РїР»Р°РЅС‹ СЂР°Р·РІРёС‚РёСЏ С‡РµСЂРµР· [Р”РѕСЂРѕР¶РЅСѓСЋ РєР°СЂС‚Сѓ](project-roadmap.md), РєРѕРіРґР° РєРѕРЅС‚РµРЅС‚ Р±СѓРґРµС‚ РґРѕР±Р°РІР»РµРЅ.
+
